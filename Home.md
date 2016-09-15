@@ -1,7 +1,7 @@
 Welcome to the mOmicron wiki!
 
 ## Quick exemple
-`%% Load / prase Omicron Object (slow)`
+`%% Load / parse Omicron Object (slow)`
 
 `Path = 'C:\Users\scholi\Dropbox\XSTMSTS\15 feb 2016'; % change with the correct path to your data`
 
